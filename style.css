@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+  }
+  body{
+    background: var(--primary-color);
+  }
+  img{
+    border: 2px solid green;
+    width: 30px;
+    height: 30px;
+    margin-left: 90%;
+  }
+  :root{
+    --primary-color: #fff;
+    --secondary-color: #212121;  
+}
+  .dark-theme{
+    --primary-color: #000;
+    --secondary-color: #fff;
+  }
+  .toggle-image{
+    border: 2px solid red;
+    width: 100%;
+  }
+  img{
+    border: 2px solid green;
+    width: 30px;
+    height: 30px;
+    margin-left: 90%;
+  }
+  .app{
+    background: var(--primary-color);
+    width: 90%;
+    max-width: 600px;
+    margin: 100px auto 0;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    /*The values of the border cannot be seen when it is in a light mode. It only shows when it is in a dark mode.*/
+    border: 1px solid whitesmoke;
+  }
+  .app h1{
+    font-size: 25px;
+    color: var(--secondary-color);
+    font-weight: 600;
+    border-bottom: 1px solid #333;
+    padding-bottom: 30px;
+  }
+  .quiz{
+    padding: 20px 0;
+   
+  }
+  .quiz h2{
+    font-size: 18px;
+    color: var(--secondary-color);
+    font-weight: 600;
+  }
+  .ans-btn{
+    background: #fff;
+    color: #000;
+    font-weight: 500;
+    width: 100%;
+    border: 1px solid #000;
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  .ans-btn:hover:not([disabled]){
+    background: #222;
+    color: #fff;
+  }
+  .ans-btn:disabled{
+    cursor: no-drop;
+  }
+  #next-btn{
+    background: #000;
+    color: whitesmoke;
+    border: 1px solid whitesmoke;
+    font-weight: 500;
+    width: 150px;
+    padding: 10px;
+    margin: 20px auto 0;
+    border-radius: 4px;
+    cursor: pointer;
+    display: none;
+  }
+  /**.correct{
+    background: #9aeabc;
+  }**/
+  /**.incorrect{
+    background: #ff9393;
+  }**/
